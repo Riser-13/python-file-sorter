@@ -27,3 +27,22 @@ Preview changes without moving any files:
 
 ```bash
 python file_sorter.py /path/to/target_folder --dry-run
+
+# TypeScript Batch File Renamer
+
+A lightweight command-line utility written in TypeScript that renames files in a target folder with a consistent prefix and zero-padded numbering (`001`, `002`, etc.), while preserving each file's extension.
+
+## Features
+
+- **Sequential numbering:** Renames files cleanly with zero-padded indices (`item_001.png`, `item_002.pdf`, ...).
+- **Custom prefix (`--prefix`):** Choose your own filename prefix instead of the default `item_`.
+- **Safe preview mode (`--dry-run`):** Preview planned renames in the terminal without modifying any files.
+- **Typed CLI arguments:** Uses explicit TypeScript interfaces and directory validation before renaming.
+
+## Usage
+
+Preview changes without renaming files:
+
+```bash
+npx ts-node rename_files.ts /path/to/folder --prefix photo_ --dry-run
+
