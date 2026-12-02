@@ -46,3 +46,28 @@ Preview changes without renaming files:
 ```bash
 npx ts-node rename_files.ts /path/to/folder --prefix photo_ --dry-run
 
+# Batch File Renamer (TypeScript & JavaScript)
+
+A lightweight command-line utility available in both **TypeScript** (`rename_files.ts`) and **JavaScript** (`rename_files.js`) that renames files in a target folder using a prefix and zero-padded numbering (`001`, `002`, etc.) while keeping each file's extension.
+
+## Files Included
+
+- `rename_files.ts` — TypeScript CLI with typed options and directory validation.
+- `rename_files.js` — Standalone JavaScript CLI using Node.js built-ins (`node:fs` and `node:path`) with no compile step needed.
+
+## Features
+
+- **Sequential numbering:** Renames files cleanly with zero-padded indices (`item_001.png`, `item_002.pdf`, ...).
+- **Custom prefix (`--prefix`):** Choose your own filename prefix instead of the default `item_`.
+- **Safe preview mode (`--dry-run`):** Prints planned renames in the terminal without modifying any files.
+- **Zero external dependencies:** Uses only Node.js built-in modules.
+
+## Usage
+
+### Run JavaScript Directly (`rename_files.js`)
+
+Preview changes without renaming files:
+
+```bash
+node rename_files.js /path/to/folder --prefix photo_ --dry-run
+
